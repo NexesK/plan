@@ -1,7 +1,7 @@
 // Service worker : garde l'appli en cache pour qu'elle marche hors ligne.
-// 9400819a57 est remplacé par build-web.sh à chaque build : un nouveau numéro
+// 7acee1c561 est remplacé par build-web.sh à chaque build : un nouveau numéro
 // déclenche la mise à jour automatique chez les élèves (au prochain lancement avec internet).
-var CACHE = 'plankyoku-9400819a57';
+var CACHE = 'plankyoku-7acee1c561';
 var FILES = [
   './', 'index.html', 'style.css', 'app.js', 'plan.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'

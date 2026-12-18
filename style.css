@@ -87,3 +87,8 @@ a { color: var(--blue); }
 .kimg img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .kimg figcaption { position: absolute; top: 6px; left: 6px; width: 24px; height: 24px; border-radius: 50%;
   background: var(--red); color: #fff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+summary.grade .belt { display: inline-block; width: 28px; height: 10px; border-radius: 3px; margin: 0 8px 0 4px;
+  vertical-align: middle; border: 1px solid #555; }
+summary.grade .muted { float: right; font-weight: normal; }
+details h4 { margin: 14px 0 2px; font-size: 15px; color: var(--red); }
+details h4 + ul { margin-top: 2px; }

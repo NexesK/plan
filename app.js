@@ -178,7 +178,7 @@ function go(v) {
 window.appBack = function () {
   if (rest.active) { stopRest(); return true; }
   if (view.name === 'guide' || view.name === 'finish') { go({ name: 'session', id: view.id }); return true; }
-  if (view.name === 'session' || view.name === 'revNew') { go({ name: 'home' }); return true; }
+  if (view.name === 'session' || view.name === 'revNew' || view.name === 'grades') { go({ name: 'home' }); return true; }
   if (view.name === 'revRun') { go({ name: 'revNew', rev: view.rev }); return true; }
   if (view.name === 'revEnd') { go({ name: 'revRun', rev: view.rev }); return true; }
   return false;
@@ -257,6 +257,9 @@ function renderHome() {
       }).join('') + '</details>';
   }
   h += '</div>';
+
+  h += '<div class="row card" data-a="grades"><div class="grow"><h3>Programme des grades</h3>' +
+    '<div class="muted">Du 10e kyu au Shodan</div></div><div class="muted">›</div></div>';
 
   h += '<div class="card"><details><summary>Priorités du cycle</summary><ul>' +
     PLAN.priorites.map(function (p) { return '<li><b>' + esc(p.label) + '</b> : ' + esc(p.text) + '</li>'; }).join('') +
@@ -472,15 +475,33 @@ function renderRevEnd() {
   document.getElementById('revcomment').value = r.comment || '';
 }
 
+// Programme des grades (livret « Passeport pédagogique Shin Kyokushinkai »).
+function renderGrades() {
+  var h = '<button class="back" data-a="home">‹ Accueil</button><h1>Programme des grades</h1>' +
+    '<div class="muted">D\'après le passeport pédagogique Shin Kyokushinkai</div>';
+  h += PLAN.grades.map(function (g) {
+    return '<div class="card"><details><summary class="grade">' +
+      '<span class="belt" style="background:' + esc(g.color) + '"></span>' +
+      esc(g.grade) + '<span class="muted">' + esc(g.belt) + '</span></summary>' +
+      (g.intro ? '<p class="muted">' + esc(g.intro) + '</p>' : '') +
+      g.sections.map(function (s) {
+        return '<h4>' + esc(s.title) + '</h4><ul>' +
+          s.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>';
+      }).join('') + '</details></div>';
+  }).join('');
+  app.innerHTML = h;
+}
+
 function render() {
   ({ home: renderHome, session: renderSession, guide: renderGuide, finish: renderFinish,
-     revNew: renderRevNew, revRun: renderRevRun, revEnd: renderRevEnd })[view.name]();
+     revNew: renderRevNew, revRun: renderRevRun, revEnd: renderRevEnd, grades: renderGrades })[view.name]();
 }
 
 // ---------- Actions ----------
 var resetArmed = null;
 var actions = {
   home: function () { go({ name: 'home' }); },
+  grades: function () { go({ name: 'grades' }); },
   update: function () { location.reload(); },
   open: function (ds) { go({ name: 'session', id: ds.id }); },
   guide: function (ds) { go({ name: 'guide', id: view.id, i: +ds.i }); },

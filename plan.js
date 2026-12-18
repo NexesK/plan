@@ -907,6 +907,836 @@ window.PLAN = {
         }
       ]
     }
+  ],
+  "grades": [
+    {
+      "grade": "10e kyu",
+      "belt": "Orange",
+      "color": "#f57c00",
+      "sections": [
+        {
+          "title": "Étiquette",
+          "items": [
+            "Entrée et sortie du Dojo",
+            "Comment porter correctement son Dogi",
+            "Comment porter et nouer sa ceinture",
+            "Comment plier son Karate Gi"
+          ]
+        },
+        {
+          "title": "Dachi — positions de base",
+          "items": [
+            "Yoi Dachi",
+            "Fudô Dachi",
+            "Zenkutsu Dachi",
+            "Uchi Hachiji Dachi"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Seiken Morote Tsuki (Jodan, Chudan, Gedan)",
+            "Seiken Oi Tsuki (Jodan, Chudan, Gedan)"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Seiken Mae Gedan Barai",
+            "Seiken Jodan Uke",
+            "Seiken Juji Gedan Barai"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Hiza Ganmen Geri",
+            "Mae Kin Geri",
+            "Mae Hiza Geri"
+          ]
+        },
+        {
+          "title": "Ido Geiko — déplacements",
+          "items": [
+            "Zenkutsu Dachi, Uke, Tsuki et Geri Waza : déplacement sur 3 pas en Zenkutsu Dachi, effectuer les techniques de blocages et de frappes des poings ainsi que les techniques de jambes ci-dessus"
+          ]
+        },
+        {
+          "title": "Self défense",
+          "items": [
+            "Applications sur Morote Tsuki, Jodan Uke et Gedan Barai"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "9e kyu",
+      "belt": "Orange",
+      "color": "#f57c00",
+      "sections": [
+        {
+          "title": "Étiquette",
+          "items": [
+            "Signification du Shin-Kyokushinkai"
+          ]
+        },
+        {
+          "title": "Dachi — positions de base",
+          "items": [
+            "Kokutsu Dachi",
+            "Sanchin Dachi",
+            "Musubi Dachi",
+            "Heiko Dachi",
+            "Heisoku Dachi"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Seiken Ago Uchi",
+            "Seiken Gyaku Tsuki (Jodan, Chudan, Gedan)"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Chudan Uchi Uke",
+            "Chudan Soto Uke"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Mae Chudan Geri"
+          ]
+        },
+        {
+          "title": "Ido Geiko — déplacements",
+          "items": [
+            "Sanchin Dachi et Kokutsu Dachi, Tsuki, Uke et Geri Waza"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Taikyoku Sono Ichi",
+            "Taikyoku Sono Ni"
+          ]
+        },
+        {
+          "title": "Sanbon Kumite — déplacement combat sur 3 pas",
+          "items": [
+            "Zenkutsu Dachi — Ayumi Ashi / Hiki Ashi",
+            "Tori : Ayumi Ashi / Oi Tsuki Jodan, Oi Tsuki Chudan, Oi Tsuki Gedan",
+            "Uke : Hiki Ashi / Jodan Uke, Chudan Soto Uke, Mae Gedan Barai / Chudan Gyaku Tsuki"
+          ]
+        },
+        {
+          "title": "Self défense",
+          "items": [
+            "Application sur Uchi Uke et Soto Uke"
+          ]
+        },
+        {
+          "title": "Exercices respiratoires",
+          "items": [
+            "Nogare 1 et 2"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "8e kyu",
+      "belt": "Bleue",
+      "color": "#1e88e5",
+      "sections": [
+        {
+          "title": "Préparation",
+          "items": [
+            "Exercices généraux d'échauffements et d'étirements",
+            "Initiation aux chutes"
+          ]
+        },
+        {
+          "title": "Dachi — positions de base",
+          "items": [
+            "Kiba Dachi",
+            "Shiko Dachi"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Tate Tsuki (Jodan, Chudan, Gedan)",
+            "Jun Tsuki (Jodan, Chudan, Gedan)",
+            "Shita Tsuki",
+            "Kagi Tsuki"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Morote Chudan Uchi Uke",
+            "Chudan Uchi Uke / Gedan Barai"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Mae Jodan Geri",
+            "Ashi Barai (Teisoku)"
+          ]
+        },
+        {
+          "title": "Ido Geiko — déplacements",
+          "items": [
+            "Kiba Dachi Yon Ju Go et Mae Kiba Dachi, Kaiten Waza et Enki Geiko"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Taikyoku Sono San"
+          ]
+        },
+        {
+          "title": "Ippon Kumite — déplacement combat sur 1 pas",
+          "items": [
+            "Blocages sur (Migi – Hidari) Oi Tsuki (Chudan – Jodan) puis contre-attaques"
+          ]
+        },
+        {
+          "title": "Renraku — en garde basse",
+          "items": [
+            "1) Changement de garde — Ayumi Ashi : Mae Chudan Geri — Chudan Gyaku Tsuki",
+            "2) Hiki Ashi : Soto Uke / Gedan Barai — Chudan Gyaku Tsuki"
+          ]
+        },
+        {
+          "title": "Self défense",
+          "items": [
+            "Applications sur Uchi Uke / Gedan Barai et Morote Uchi Uke",
+            "Démontrer Ashi Barai / Gedan Gyaku Tsuki"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "7e kyu",
+      "belt": "Bleue",
+      "color": "#1e88e5",
+      "sections": [
+        {
+          "title": "Étiquette",
+          "items": [
+            "Procédure et éthique du Dojo, saluts du début et de fin de cours"
+          ]
+        },
+        {
+          "title": "Dachi — position de base",
+          "items": [
+            "Neko Ashi Dachi"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Tettsui Oroshi Ganmen Uchi",
+            "Tettsui Komi-kame",
+            "Tettsui Hizo Uchi",
+            "Tettsui Yoko Uchi (Jodan, Chudan, Gedan)"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Mawashi Gedan Barai",
+            "Tegatana Shuto Mawashi Uke"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Mae Chusoku Keage",
+            "Haisoku Mawashi Uchi Keage",
+            "Teisoku Mawashi Soto Keage",
+            "Sokuto Yoko Keage"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Pinan Sono Ichi"
+          ]
+        },
+        {
+          "title": "Ippon Kumite",
+          "items": [
+            "Blocages sur (Migi – Hidari) Mae Chudan Geri puis contre-attaques"
+          ]
+        },
+        {
+          "title": "Renraku — en garde basse",
+          "items": [
+            "Ayumi Ashi : Mae Geri — Yoko Geri — Ushiro Geri — Chudan Gyaku Tsuki"
+          ]
+        },
+        {
+          "title": "Self défense",
+          "items": [
+            "Applications sur Tegatana Shuto Mawashi Uke et Mawashi Gedan Barai"
+          ]
+        },
+        {
+          "title": "Techniques respiratoires",
+          "items": [
+            "Ibuki San Kai"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "6e kyu",
+      "belt": "Jaune",
+      "color": "#fdd835",
+      "sections": [
+        {
+          "title": "Dachi — position de base",
+          "items": [
+            "Tsuru Ashi Dachi"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Uraken Ganmen Uchi",
+            "Uraken Sayu Ganmen Uchi",
+            "Uraken Hizo Uchi",
+            "Uraken Mawashi Uchi",
+            "Uraken Oroshi Uchi",
+            "Nihon Nukite (Me Tsuki)",
+            "Yonhon Nukite (Jodan, Chudan)"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Seiken Juji Uke (Jodan, Gedan)"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Kansetsu Geri",
+            "Yoko Chudan Geri",
+            "Mawashi Gedan Geri (Haisoku, Chusoku)"
+          ]
+        },
+        {
+          "title": "Ido Geiko — déplacements",
+          "items": [
+            "Tsuru Ashi Dachi / Geri Waza"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Pinan Sono Ni"
+          ]
+        },
+        {
+          "title": "Bunkai",
+          "items": [
+            "Pinan Sono Ni"
+          ]
+        },
+        {
+          "title": "Ippon Kumite",
+          "items": [
+            "Blocages sur (Migi, Hidari) Chudan Yoko Geri puis contre-attaques"
+          ]
+        },
+        {
+          "title": "Jiyû Ippon Kumite",
+          "items": [
+            "Reprise en déplacements combats de toutes les techniques du Kihon"
+          ]
+        },
+        {
+          "title": "Kumite",
+          "items": [
+            "Jiyû Kumite : 2 rounds de 2 minutes"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "5e kyu",
+      "belt": "Jaune",
+      "color": "#fdd835",
+      "sections": [
+        {
+          "title": "Dachi — position de base",
+          "items": [
+            "Moro Ashi Dachi"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Shotei Uchi (Jodan, Chudan, Gedan)",
+            "Jodan Hiji Ate"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Shotei Uke (Jodan, Chudan, Gedan)"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Mawashi Chudan Geri (Haisoku, Chusoku)",
+            "Ushiro Geri (Chudan, Gedan)"
+          ]
+        },
+        {
+          "title": "Ido Geiko — déplacements",
+          "items": [
+            "Moro Ashi Dachi / Osae Uke — Uraken Ganmen Uchi",
+            "Pratique des 3 méthodes pour Ushiro Geri"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Pinan Sono San"
+          ]
+        },
+        {
+          "title": "Bunkai",
+          "items": [
+            "Pinan Sono San"
+          ]
+        },
+        {
+          "title": "Ippon Kumite",
+          "items": [
+            "Blocages sur (Migi – Hidari) Chudan Mawashi Geri puis contre-attaques"
+          ]
+        },
+        {
+          "title": "Jiyû Ippon Kumite",
+          "items": [
+            "Reprise en déplacements combats de toutes les techniques du Kihon"
+          ]
+        },
+        {
+          "title": "Kumite",
+          "items": [
+            "Jiyû Kumite : 3 rounds de 2 minutes"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "4e kyu",
+      "belt": "Verte",
+      "color": "#43a047",
+      "sections": [
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Shuto Sakotsu Uchi",
+            "Shuto Yoko Ganmen Uchi",
+            "Shuto Uchi Komi",
+            "Shuto Hizo Uchi",
+            "Shuto Jodan Uchi Uchi"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Shuto Jodan Uke",
+            "Shuto Mae Gedan Barai",
+            "Shuto Chudan Uchi Uke",
+            "Shuto Chudan Soto Uke",
+            "Shuto Jodan Uchi Uke",
+            "Mae Shuto Mawashi Uke"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Mawashi Jodan Geri (Haisoku, Chusoku)",
+            "Yoko Jodan Geri",
+            "Ushiro Jodan Geri"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Sanchin No Kata"
+          ]
+        },
+        {
+          "title": "Ippon Kumite",
+          "items": [
+            "Blocages sur (Migi – Hidari) Jodan Mawashi Geri puis contre-attaques"
+          ]
+        },
+        {
+          "title": "Kumite",
+          "items": [
+            "Jiyû Kumite (full contact) : 5 rounds de 2 minutes"
+          ]
+        },
+        {
+          "title": "Renraku",
+          "items": [
+            "Léger retrait du pied avant Yori Ashi : Gedan Barai, Seiken Ago Uchi / Seiken Gyaku Chudan Tsuki",
+            "Ayumi Ashi : Mae Geri suivi de Mawashi Geri, puis Ushiro Mawashi Geri, Mae Gedan Barai / Seiken Gyaku Chudan Tsuki",
+            "Toutes les techniques de jambe Jodan, les poings restent fermés à tout moment"
+          ]
+        },
+        {
+          "title": "Self défense",
+          "items": [
+            "2 applications au minimum sur Mae Shuto Mawashi Uke"
+          ]
+        },
+        {
+          "title": "Stamina — condition physique",
+          "items": [
+            "30 flexions des bras sur les poings",
+            "50 abdominaux pieds à plat au sol",
+            "10 sauts pieds joints au-dessus d'une ceinture tendue à hauteur des hanches"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "3e kyu",
+      "belt": "Verte",
+      "color": "#43a047",
+      "sections": [
+        {
+          "title": "Dachi — position de base",
+          "items": [
+            "Kake Dachi"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Chudan Hiji Ate",
+            "Mae Chudan Hiji Ate",
+            "Age Hiji Ate (Chudan, Jodan)",
+            "Ushiro Hiji Ate",
+            "Oroshi Hiji Ate"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Shuto Juji Uke (Jodan, Gedan)"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Mae Kakato Geri (Gedan, Chudan, Jodan)",
+            "Jodan Ago Geri"
+          ]
+        },
+        {
+          "title": "Ido Geiko — Sayu Geiko — déplacements",
+          "items": [
+            "Sayu Geiko : Kake Dachi / Yoko Uraken Uchi",
+            "Sayu Geiko : Jodan Yoko Geri"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Pinan Sono Yon"
+          ]
+        },
+        {
+          "title": "Bunkai",
+          "items": [
+            "Pinan Sono Yon"
+          ]
+        },
+        {
+          "title": "Kumite",
+          "items": [
+            "Jiyû Kumite : 6 rounds de 2 minutes"
+          ]
+        },
+        {
+          "title": "Stamina — condition physique",
+          "items": [
+            "40 flexions de bras sur les poings",
+            "10 flexions de bras sur 2 x 5 doigts",
+            "80 abdominaux pieds à plat au sol",
+            "15 sauts pieds joints au-dessus d'une ceinture tendue à hauteur des hanches"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "2e kyu",
+      "belt": "Marron",
+      "color": "#6d4c41",
+      "sections": [
+        {
+          "title": "Étiquette",
+          "items": [
+            "Questions générales sur le karaté, le Shin-Kyokushinkai"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Hira Ken Tsuki (Jodan, Chudan)",
+            "Hira Ken Oroshi Uchi",
+            "Hira Ken Mawashi Uchi",
+            "Haishu Uchi (Jodan, Chudan)",
+            "Koken Uchi (Jodan, Chudan, Gedan)",
+            "Age Jodan Tsuki"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Koken Uke (Jodan, Chudan, Gedan)"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Tobi Mae Geri (3 méthodes)",
+            "Tobi Nidan Geri"
+          ]
+        },
+        {
+          "title": "Ido Geiko — Sayu Geiko — déplacements",
+          "items": [
+            "Tobi Mae Geri"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Pinan Sono Go",
+            "Gekisai-Dai",
+            "Taikyoku Sono Ichi et Ni en Ura",
+            "Sokugi Taikyoku Sono Ichi (Kansetsu Geri / Mae Jodan Geri)"
+          ]
+        },
+        {
+          "title": "Bunkai",
+          "items": [
+            "Pinan Sono Go"
+          ]
+        },
+        {
+          "title": "Kumite",
+          "items": [
+            "Jiyû Kumite : 7 rounds de 2 minutes"
+          ]
+        },
+        {
+          "title": "Renraku",
+          "items": [
+            "Position et garde libre de combat / se protéger la tête : Oi Tsuki, Gyaku Tsuki, Oi Tsuki, Shita Tsuki"
+          ]
+        },
+        {
+          "title": "Tameshiwari",
+          "items": [
+            "Casse au choix de l'élève (2 planches minimum)"
+          ]
+        },
+        {
+          "title": "Stamina — condition physique",
+          "items": [
+            "50 flexions de bras sur les poings",
+            "20 flexions de bras sur 2 x 5 doigts",
+            "100 abdominaux pieds à plat au sol",
+            "10 sauts pieds joints sur sac",
+            "20 sauts pieds joints au-dessus d'une ceinture tendue à hauteur des hanches"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "1er kyu",
+      "belt": "Marron",
+      "color": "#6d4c41",
+      "sections": [
+        {
+          "title": "Instruction",
+          "items": [
+            "Le (la) candidat(e) doit être capable de diriger un cours"
+          ]
+        },
+        {
+          "title": "Arbitrage",
+          "items": [
+            "À ce niveau, le titre de Juge Stagiaire est requis"
+          ]
+        },
+        {
+          "title": "Étiquette",
+          "items": [
+            "Réciter les 7 serments du Dojo en français"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Ryuto Ken Tsuki (Jodan, Chudan)",
+            "Naka Yubi Ippon Ken (Jodan, Chudan)",
+            "Oya Yubi Ippon Ken (Jodan, Chudan, Gedan)",
+            "Hitosashi Yubi Ippon Ken (Jodan, Chudan)"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Kake Uke (Jodan, Chudan)",
+            "Chudan Haito Uchi Uke"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Oroshi Uchi Kakato Geri",
+            "Oroshi Soto Kakato Geri",
+            "Jodan Uchi Haisoku Geri",
+            "Tobi Yoko Geri"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Tsuki No Kata",
+            "Yantsu",
+            "Taikyoku Sono San en Ura",
+            "Sokugi Taikyoku Sono Ni (Chudan Yoko Geri / Mae Keage)"
+          ]
+        },
+        {
+          "title": "Bunkai",
+          "items": [
+            "Yantsu"
+          ]
+        },
+        {
+          "title": "Kumite",
+          "items": [
+            "Jiyû Kumite : 8 rounds de 2 minutes"
+          ]
+        },
+        {
+          "title": "Renraku",
+          "items": [
+            "Position libre de combat / se protéger la tête : Oi Mawashi Geri, Oi Tsuki, Gyaku Tsuki, Gyaku Mawashi Geri"
+          ]
+        },
+        {
+          "title": "Stamina — condition physique",
+          "items": [
+            "70 flexions de bras sur les poings",
+            "10 flexions de bras sur 2 x 3 doigts",
+            "100 abdominaux pieds à plat au sol",
+            "20 sauts pieds joints sur un sac",
+            "20 sauts pieds joints au-dessus d'une ceinture tendue à hauteur des hanches"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": "Shodan — 1er Dan",
+      "belt": "Noire (Sempai)",
+      "color": "#000000",
+      "intro": "Le (la) candidat(e) qui s'inscrit au Shodan sera testé(e) sur toutes les techniques et katas des grades précédents. Il (elle) sera testé(e) sur ses qualités physiques, morales et sa capacité à enseigner les techniques de base. Les techniques pourront être demandées en Gyaku. Toute blessure ou handicap permanent doit être mentionné par écrit par un docteur en médecine afin d'être recevable par le Jury qui sera seul juge en la matière. Pour un(e) candidat(e) de moins de 30 ans, celui (celle)-ci doit attester d'une expérience en compétition knock-down nationale.",
+      "sections": [
+        {
+          "title": "Arbitrage",
+          "items": [
+            "À ce niveau, le titre de Juge National B est requis"
+          ]
+        },
+        {
+          "title": "Seiken Waza — techniques de poings",
+          "items": [
+            "Morote Haito Uchi (Jodan, Chudan)",
+            "Haito Uchi (Jodan, Chudan, Gedan)"
+          ]
+        },
+        {
+          "title": "Uke Waza — techniques de blocages",
+          "items": [
+            "Morote Kake Uke (Jodan, Chudan)",
+            "Osae Uke"
+          ]
+        },
+        {
+          "title": "Geri Waza — techniques de jambes",
+          "items": [
+            "Kake Geri (Kakato, Chusoku) (Jodan, Chudan, Gedan)",
+            "Ushiro Mawashi Geri (Jodan, Chudan, Gedan)",
+            "Méthodes de blocages avec les jambes"
+          ]
+        },
+        {
+          "title": "Kata",
+          "items": [
+            "Tensho",
+            "Saiha",
+            "Pinan Sono Ichi en Ura",
+            "Sokugi Taikyoku Sono San (Yoko Jodan Geri / Uchi et Soto Keage)"
+          ]
+        },
+        {
+          "title": "Bunkai",
+          "items": [
+            "Saiha"
+          ]
+        },
+        {
+          "title": "Kumite",
+          "items": [
+            "Jiyû Kumite : 10 rounds de 2 minutes"
+          ]
+        },
+        {
+          "title": "Renraku",
+          "items": [
+            "Position libre de combat / se protéger la tête : Gyaku Mawashi Geri, Ushiro Mawashi Geri, Gyaku Jodan Mae Geri, Gyaku Mawashi Geri, Tobi Ushiro Mawashi Geri"
+          ]
+        },
+        {
+          "title": "Tameshiwari",
+          "items": [
+            "1 casse avec seiken (2 planches)"
+          ]
+        },
+        {
+          "title": "Stamina — condition physique",
+          "items": [
+            "80 flexions de bras sur les poings",
+            "10 flexions de bras sur 2 x 2 doigts",
+            "150 abdominaux pieds à plat au sol",
+            "100 squats"
+          ]
+        }
+      ]
+    }
   ]
 }
 ;
