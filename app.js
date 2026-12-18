@@ -27,8 +27,10 @@ var SESSIONS = [];
 PLAN.weeks.forEach(function (w) {
   w.sessions.forEach(function (s) { s.week = w; SESSIONS.push(s); });
 });
-var KIHON_KYU = {}, KIHON_DESC = {}, KIHON_SESSIONS = {};
-PLAN.kihons.forEach(function (c) { c.items.forEach(function (k) { KIHON_KYU[k.name] = k.kyu; KIHON_DESC[k.name] = k.desc; }); });
+var KIHON_KYU = {}, KIHON_DESC = {}, KIHON_IMG = {}, KIHON_SESSIONS = {};
+PLAN.kihons.forEach(function (c) { c.items.forEach(function (k) {
+  KIHON_KYU[k.name] = k.kyu; KIHON_DESC[k.name] = k.desc; KIHON_IMG[k.name] = k.img || [];
+}); });
 SESSIONS.forEach(function (s) {
   s.steps.forEach(function (step) {
     (step.kihon || []).forEach(function (n) { (KIHON_SESSIONS[n] = KIHON_SESSIONS[n] || []).push(s.id); });
@@ -207,12 +209,23 @@ if (IS_WEB) {
   // Demande au navigateur de ne pas effacer la progression pour libérer de la place.
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
 }
+// Nouvelle version téléchargée (signalée par le service worker, voir index.html).
+// Le bandeau n'apparaît que sur l'accueil, pour ne jamais couper une séance en cours.
+var UPDATE_READY = false;
+window.pkUpdateReady = function () {
+  UPDATE_READY = true;
+  if (view.name === 'home') render();
+};
 
 // ---------- Écrans ----------
 function renderHome() {
   var done = SESSIONS.filter(function (s) { return st(s.id).done; }).length;
   var next = SESSIONS.filter(function (s) { return !st(s.id).done; })[0];
   var h = '<h1>Plan Kyoku</h1><div class="muted">' + esc(PLAN.title) + '</div>';
+  if (UPDATE_READY) {
+    h += '<div class="box validation"><b>Nouvelle version disponible</b>Ta progression est conservée.' +
+      '<button class="btn ok" data-a="update">Mettre à jour</button></div>';
+  }
   if (IS_WEB && !IS_INSTALLED) {
     h += '<div class="box consigne"><b>Pas encore installée ?</b>Ajoute l\'appli à ton écran d\'accueil pour l\'utiliser sans internet. ' +
       '<a href="installer.html">Voir comment faire</a></div>';
@@ -280,7 +293,12 @@ var KIHON_NOTE = 'Touche une technique pour voir son explication. Descriptions i
 function kihonLi(name, info) {
   var label = esc(name) + (info ? ' <span class="muted">' + info + '</span>' : '');
   if (!KIHON_DESC[name]) return '<li>' + label + '</li>';
-  return '<li class="kdl"><details class="kd"><summary>' + label + '</summary><p>' + esc(KIHON_DESC[name]) + '</p></details></li>';
+  var imgs = KIHON_IMG[name].map(function (src, i, all) {
+    return '<figure><img src="' + esc(src) + '" alt="' + esc(name) + '" loading="lazy">' +
+      (all.length > 1 ? '<figcaption>' + (i + 1) + '</figcaption>' : '') + '</figure>';
+  }).join('');
+  return '<li class="kdl"><details class="kd"><summary>' + label + '</summary><p>' + esc(KIHON_DESC[name]) + '</p>' +
+    (imgs ? '<div class="kimg">' + imgs + '</div>' : '') + '</details></li>';
 }
 function kihonBox(names) {
   return '<div class="box kihon"><b>Techniques du jour</b><ul>' + names.map(function (n) {
@@ -463,6 +481,7 @@ function render() {
 var resetArmed = null;
 var actions = {
   home: function () { go({ name: 'home' }); },
+  update: function () { location.reload(); },
   open: function (ds) { go({ name: 'session', id: ds.id }); },
   guide: function (ds) { go({ name: 'guide', id: view.id, i: +ds.i }); },
   prev: function () { go({ name: 'guide', id: view.id, i: view.i - 1 }); },

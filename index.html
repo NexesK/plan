@@ -26,7 +26,18 @@
 <script>
 // Version web uniquement : met l'appli en cache pour qu'elle marche hors ligne.
 if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
-  navigator.serviceWorker.register('sw.js');
+  // Sans service worker au chargement = première installation : pas de bandeau.
+  var hadSW = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (hadSW && window.pkUpdateReady) pkUpdateReady();
+    hadSW = true;
+  });
+  navigator.serviceWorker.register('sw.js').then(function (reg) {
+    // Revenir sur l'appli (depuis l'arrière-plan) relance aussi la recherche de mise à jour.
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') reg.update();
+    });
+  });
 }
 </script>
 </body>

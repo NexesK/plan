@@ -1,11 +1,11 @@
 // Service worker : garde l'appli en cache pour qu'elle marche hors ligne.
-// 15fa0a3ed0 est remplacé par build-web.sh à chaque build : un nouveau numéro
+// 9400819a57 est remplacé par build-web.sh à chaque build : un nouveau numéro
 // déclenche la mise à jour automatique chez les élèves (au prochain lancement avec internet).
-var CACHE = 'plankyoku-15fa0a3ed0';
+var CACHE = 'plankyoku-9400819a57';
 var FILES = [
   './', 'index.html', 'style.css', 'app.js', 'plan.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
-];
+].concat(["img/jun-tsuki.jpg","img/seiken-gyaku-tsuki.jpg","img/seiken-mae-gedan-barai-1.jpg","img/seiken-mae-gedan-barai-2.jpg","img/seiken-morote-tsuki.jpg","img/seiken-oi-tsuki.jpg"]); // illustrations des kihons, listées par build-web.sh
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {

@@ -672,12 +672,18 @@ window.PLAN = {
         {
           "name": "Seiken Morote Tsuki",
           "kyu": 10,
-          "desc": "Double coup de poing : les deux poings partent ensemble des hanches et frappent chudan (plexus) en même temps. Points clés : rotation des deux poings à l'impact, coudes qui frôlent les flancs, épaules basses, expiration au moment de l'impact."
+          "desc": "Double coup de poing : les deux poings partent ensemble des hanches et frappent chudan (plexus) en même temps. Points clés : rotation des deux poings à l'impact, coudes qui frôlent les flancs, épaules basses, expiration au moment de l'impact.",
+          "img": [
+            "img/seiken-morote-tsuki.jpg"
+          ]
         },
         {
           "name": "Seiken Oi Tsuki — Jodan, Chudan, Gedan",
           "kyu": 10,
-          "desc": "Coup de poing en avançant : on fait un pas et on frappe avec le bras du même côté que la jambe avant. Jodan = visage, chudan = plexus, gedan = bas-ventre. Points clés : le poing arrive en même temps que le pied se pose, le hikite (l'autre poing) revient fermement à la hanche, les hanches restent basses pendant le pas."
+          "desc": "Coup de poing en avançant : on fait un pas et on frappe avec le bras du même côté que la jambe avant. Jodan = visage, chudan = plexus, gedan = bas-ventre. Points clés : le poing arrive en même temps que le pied se pose, le hikite (l'autre poing) revient fermement à la hanche, les hanches restent basses pendant le pas.",
+          "img": [
+            "img/seiken-oi-tsuki.jpg"
+          ]
         },
         {
           "name": "Seiken Ago Uchi",
@@ -687,7 +693,10 @@ window.PLAN = {
         {
           "name": "Seiken Gyaku Tsuki — Jodan, Chudan, Gedan",
           "kyu": 9,
-          "desc": "Coup de poing inversé : on frappe avec le bras opposé à la jambe avant. Points clés : toute la puissance vient de la rotation des hanches, le talon arrière reste au sol, le bras est tendu sans verrouiller le coude, le hikite revient à la hanche."
+          "desc": "Coup de poing inversé : on frappe avec le bras opposé à la jambe avant. Points clés : toute la puissance vient de la rotation des hanches, le talon arrière reste au sol, le bras est tendu sans verrouiller le coude, le hikite revient à la hanche.",
+          "img": [
+            "img/seiken-gyaku-tsuki.jpg"
+          ]
         },
         {
           "name": "Tate Tsuki — Jodan, Chudan, Gedan",
@@ -697,7 +706,10 @@ window.PLAN = {
         {
           "name": "Jun Tsuki — Jodan, Chudan, Gedan",
           "kyu": 8,
-          "desc": "Coup de poing direct avec le bras avant (même côté que la jambe avant), sans faire de pas, contrairement à l'oi tsuki. Points clés : petite rotation des hanches vers l'avant, l'épaule ne part pas devant, retour rapide en garde. (Le geste exact peut varier selon le dojo.)"
+          "desc": "Coup de poing direct avec le bras avant (même côté que la jambe avant), sans faire de pas, contrairement à l'oi tsuki. Points clés : petite rotation des hanches vers l'avant, l'épaule ne part pas devant, retour rapide en garde. (Le geste exact peut varier selon le dojo.)",
+          "img": [
+            "img/jun-tsuki.jpg"
+          ]
         },
         {
           "name": "Shita Tsuki",
@@ -772,7 +784,11 @@ window.PLAN = {
         {
           "name": "Seiken Mae Gedan Barai",
           "kyu": 10,
-          "desc": "Balayage bas devant soi : le poing part près de l'oreille opposée et balaie vers le bas, devant le corps, pour finir au-dessus du genou avant. Il sert à dévier un coup de pied ou un coup de poing bas. Points clés : les bras se croisent en préparation, l'avant-bras frappe, le hikite revient à la hanche."
+          "desc": "Balayage bas devant soi : le poing part près de l'oreille opposée et balaie vers le bas, devant le corps, pour finir au-dessus du genou avant. Il sert à dévier un coup de pied ou un coup de poing bas. Points clés : les bras se croisent en préparation, l'avant-bras frappe, le hikite revient à la hanche.",
+          "img": [
+            "img/seiken-mae-gedan-barai-1.jpg",
+            "img/seiken-mae-gedan-barai-2.jpg"
+          ]
         },
         {
           "name": "Seiken Jodan Uke",
